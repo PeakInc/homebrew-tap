@@ -5,23 +5,23 @@ class Peak < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.0/peak-0.13.0-darwin-arm64.tar.gz"
-      sha256 "e5872318061ddf9fced75fd04825b4cfe4f7d87a93ffbffde022226fc66cda1b"
+      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.1/peak-0.13.1-darwin-arm64.tar.gz"
+      sha256 "015954c4bda782ae92cedba3a236a55868921973d442c14d30b9142e0e51cbdb"
     end
     on_intel do
-      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.0/peak-0.13.0-darwin-x64.tar.gz"
-      sha256 "8a7365da9c611cd7fe73f790ec01cba33652a818bb12b4a3a2212cb700e93744"
+      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.1/peak-0.13.1-darwin-x64.tar.gz"
+      sha256 "ccc4117c8dd7de052572c30f061dc31f562704b9973fc917cc2141abeca9cf36"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.0/peak-0.13.0-linux-arm64.tar.gz"
-      sha256 "3fb86ec15922ba8e84b2e1a7fc7b6e19e49b4022aec12081665f2479b5c6b843"
+      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.1/peak-0.13.1-linux-arm64.tar.gz"
+      sha256 "ddd582f2a609773589b5592d2e3ad036d188d4036481b365fa684e6ab384a84f"
     end
     on_intel do
-      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.0/peak-0.13.0-linux-x64.tar.gz"
-      sha256 "2058aae87ac690d5e457ec6390bb5f3da9314c185b13b13fa9e9f089df5b1e15"
+      url "https://github.com/PeakInc/homebrew-tap/releases/download/v0.13.1/peak-0.13.1-linux-x64.tar.gz"
+      sha256 "c2b264e26af34d63cdd23c63d992ac0c6c162e32695fc168d9ca7765506957d9"
     end
   end
 
